@@ -39,10 +39,10 @@
                 "language": "GLSL",
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-24T14:58:43Z",
-                "open_issues": 26,
+                "open_issues": 27,
                 "owner": "patriciogonzalezvivo",
                 "repo": "lygia",
-                "stars": 3526,
+                "stars": 3531,
                 "topics": [
                   "cuda",
                   "directx",
@@ -102,7 +102,7 @@
                 "open_issues": 3,
                 "owner": "raphaelameaume",
                 "repo": "fragment",
-                "stars": 952,
+                "stars": 953,
                 "topics": [
                   "creative-coding",
                   "generative-art",
@@ -152,7 +152,7 @@
                 "id": 475543858,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-25T12:30:09Z",
+                "last_commit": "2026-11-28T14:20:27Z",
                 "open_issues": 0,
                 "owner": "heestand-xyz",
                 "repo": "AsyncGraphics",
@@ -264,11 +264,11 @@
                 "id": 576201,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T18:50:23Z",
-                "open_issues": 402,
+                "last_commit": "2026-11-28T20:09:24Z",
+                "open_issues": 401,
                 "owner": "mrdoob",
                 "repo": "three.js",
-                "stars": 119564,
+                "stars": 119648,
                 "topics": [
                   "3d",
                   "augmented-reality",
@@ -299,10 +299,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T11:22:53Z",
-                "open_issues": 31,
+                "open_issues": 32,
                 "owner": "BabylonJS",
                 "repo": "Babylon.js",
-                "stars": 26469,
+                "stars": 26513,
                 "topics": [
                   "3d",
                   "babylon",
@@ -336,7 +336,7 @@
                 "open_issues": 141,
                 "owner": "theatre-js",
                 "repo": "theatre",
-                "stars": 13131,
+                "stars": 13141,
                 "topics": [
                   "animation",
                   "devtools",
@@ -364,7 +364,7 @@
                 "open_issues": 127,
                 "owner": "regl-project",
                 "repo": "regl",
-                "stars": 5608,
+                "stars": 5609,
                 "topics": [
                   "javascript",
                   "regl",
@@ -389,7 +389,7 @@
                 "open_issues": 27,
                 "owner": "oframe",
                 "repo": "ogl",
-                "stars": 4766,
+                "stars": 4768,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:37:45.945Z"
@@ -410,7 +410,7 @@
                 "open_issues": 177,
                 "owner": "kripken",
                 "repo": "ammo.js",
-                "stars": 4614,
+                "stars": 4616,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:37:45.945Z"
@@ -452,7 +452,7 @@
                 "open_issues": 56,
                 "owner": "greggman",
                 "repo": "twgl.js",
-                "stars": 3037,
+                "stars": 3038,
                 "topics": [
                   "webgl",
                   "webgl2"
@@ -472,8 +472,8 @@
                 "id": 50340928,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T22:50:27Z",
-                "open_issues": 43,
+                "last_commit": "2026-11-28T21:49:39Z",
+                "open_issues": 25,
                 "owner": "visgl",
                 "repo": "luma.gl",
                 "stars": 2502,
@@ -631,7 +631,7 @@
                 "open_issues": 17,
                 "owner": "keijiro",
                 "repo": "Klak",
-                "stars": 2010,
+                "stars": 2009,
                 "topics": [
                   "plugin",
                   "unity",
@@ -872,7 +872,7 @@
                 "open_issues": 48,
                 "owner": "stackgl",
                 "repo": "shader-school",
-                "stars": 4413,
+                "stars": 4411,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:37:45.945Z"
@@ -917,8 +917,8 @@
                 "id": 182890512,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-11-24T04:21:10Z",
-                "open_issues": 19,
+                "last_commit": "2026-11-28T04:26:23Z",
+                "open_issues": 24,
                 "owner": "jasonwebb",
                 "repo": "morphogenesis-resources",
                 "stars": 2311,
@@ -1193,11 +1193,11 @@
             "id": 26898879,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-27T19:03:31Z",
+            "last_commit": "2026-11-28T17:38:19Z",
             "open_issues": 171,
             "owner": "awesomedata",
             "repo": "awesome-public-datasets",
-            "stars": 80532,
+            "stars": 80544,
             "topics": [
               "aaron-swartz",
               "awesome-public-datasets",
@@ -1240,11 +1240,11 @@
             "id": 21958186,
             "language": "Markdown",
             "license": "MIT",
-            "last_commit": "2026-11-27T13:08:35Z",
+            "last_commit": "2026-11-28T02:45:02Z",
             "open_issues": 1,
             "owner": "ellisonleao",
             "repo": "magictools",
-            "stars": 17886,
+            "stars": 17893,
             "topics": [
               "art",
               "awesome",
@@ -1314,7 +1314,7 @@
             "open_issues": 33,
             "owner": "willianjusten",
             "repo": "awesome-audio-visualization",
-            "stars": 5120,
+            "stars": 5119,
             "topics": []
           },
           "first_seen": "2026-08-28T23:37:45.945Z"
@@ -1395,10 +1395,10 @@
             "language": "Markdown",
             "license": "MIT",
             "last_commit": "2026-06-14T09:29:51Z",
-            "open_issues": 35,
+            "open_issues": 36,
             "owner": "raphamorim",
             "repo": "awesome-canvas",
-            "stars": 1878,
+            "stars": 1879,
             "topics": [
               "awesome",
               "awesome-canvas",
@@ -1429,7 +1429,7 @@
             "open_issues": 6,
             "owner": "mattdesl",
             "repo": "graphics-resources",
-            "stars": 1863,
+            "stars": 1862,
             "topics": []
           },
           "first_seen": "2026-08-28T23:37:45.945Z"
@@ -1447,7 +1447,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-15T03:04:53Z",
-            "open_issues": 5,
+            "open_issues": 6,
             "owner": "sjfricke",
             "repo": "awesome-webgl",
             "stars": 1548,
@@ -1504,7 +1504,7 @@
             "open_issues": 2,
             "owner": "mathisonian",
             "repo": "awesome-visualization-research",
-            "stars": 992,
+            "stars": 991,
             "topics": []
           },
           "first_seen": "2026-08-28T23:37:45.945Z"
@@ -1538,7 +1538,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:51:19.955Z",
+    "last_updated": "2026-11-28T21:49:52.584Z",
     "original_repository_info": {
       "archived": false,
       "description": "Creative Coding: Generative Art, Data visualization, Interaction Design, Resources.",
@@ -1547,10 +1547,10 @@
       "language": "HTML",
       "license": null,
       "last_commit": "2026-07-21T15:01:30Z",
-      "open_issues": 45,
+      "open_issues": 46,
       "owner": "terkelg",
       "repo": "awesome-creative-coding",
-      "stars": 15665,
+      "stars": 15667,
       "topics": [
         "3d-graphics",
         "art",
